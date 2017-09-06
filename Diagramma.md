@@ -1,0 +1,1 @@
+![](https://github.com/Garasjuk/senla/blob/master/Images/diagramma.jpg)
